@@ -1,3 +1,5 @@
-Welcome to the EC327FinalRepo wiki!
+Welcome to the EC327 Wiki!
 
-This is a work-in-progress first aid app for Android called Medic101, containing all the essential first aid info you could need.
+Please refer to the README for instructions on running the app.
+
+We can't really help you otherwise :)
